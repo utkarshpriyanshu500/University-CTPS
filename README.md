@@ -17,7 +17,7 @@ Each practical contains the C programs/questions assigned for that practical.
 * C
 
 ## Status
-**Ongoing** — practical questions will be added throughout the semester.
+finished
 
 ## Author
 * Name:- Utkarsh Priyanshu
